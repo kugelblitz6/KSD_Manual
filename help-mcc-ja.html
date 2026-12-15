@@ -26,7 +26,7 @@
                                 <li><a href="#main-screen-time-controls">Time Controls</a></li>
                                 <li><a href="#main-screen-spacecraft-controls">宇宙機操作パネル</a></li>
                                 <li><a href="#main-screen-selected-object-information">選択オブジェクト情報</a></li>
-                                <li><a href="#main-screen-tracking-object-information">ターゲット情報</a></li>
+                                <li><a href="#main-screen-tracking-object-information">追跡対象情報</a></li>
                                 <li><a href="#main-screen-filter">Filter</a></li>
                                 <li><a href="#main-screen-camera-controls">Camera Controls</a></li>
                                 <li><a href="#main-screen-navball">NavBall の見方</a></li>
@@ -105,7 +105,7 @@
 
                         <h3 id="main-screen-object-selector">天体／宇宙機選択</h3>
                         <p>画面左側の項目をマウス左クリックすることで、注目選択の切り替えを行うことができます。<br />
-                            マウス中ボタンクリックで、対象をターゲットに指定できます。</p>
+                            マウス中ボタンクリックで、対象のオブジェクトを追跡対象に指定できます。</p>
 
                         <h3 id="main-screen-time-controls">時間制御</h3>
                         <p>
@@ -124,17 +124,17 @@
                         <p>画面右上には、現在選択している天体・宇宙機・地上施設の情報が表示されます。選択オブジェクトはカメラの注目先となり、宇宙機を選択した場合は飛行操作や時間加速上限の基準にもなります。</p>
                         <p>天体や軌道上のオブジェクトでは、遠点・近点、軌道長半径、離心率、軌道傾斜角、公転周期、速度などの軌道情報を確認できます。地上付近では緯度・経度・海抜高度、宇宙機では飛行状態に応じた速度や高度なども表示されます。表示項目はオブジェクトの種類によって異なります。</p>
 
-                        <h3 id="main-screen-tracking-object-information">ターゲット情報</h3>
-                        <p>ターゲットを指定すると、画面右下に選択オブジェクトとの相対情報が表示されます。距離、高度差、接近速度、交差角、位相角などを使って、ランデブーや接近状況を確認できます。計算できない項目は <b>n/a</b> と表示されます。</p>
+                        <h3 id="main-screen-tracking-object-information">追跡対象情報</h3>
+                        <p>追跡対象を指定すると、画面右下に選択オブジェクトとの相対情報が表示されます。距離、高度差、接近速度、交差角、位相角などを使って、ランデブーや接近状況を確認できます。計算できない項目は <b>n/a</b> と表示されます。</p>
                         <p>また、各ボタンの機能は以下の通りです。</p>
                         <table class="desc">
                             <tbody>
-                                <tr><td>注視する</td><td>ターゲットへ注目先を切り替えます。</td></tr>
-                                <tr><td>詳細を表示</td><td>ターゲットの詳細情報を開きます。</td></tr>
-                                <tr><td>ターゲットを解除</td><td>ターゲットの指定を解除します。</td></tr>
+                                <tr><td>注視する</td><td>追跡対象へ注目先を切り替えます。</td></tr>
+                                <tr><td>詳細を表示</td><td>追跡対象の詳細情報を開きます。</td></tr>
+                                <tr><td>追跡対象を解除</td><td>追跡対象の指定を解除します。</td></tr>
                             </tbody>
                         </table>
-                        <p>天体／宇宙機をマウス中ボタンクリックするか O キーでターゲットに指定できます。画面右側の <b>ターゲットを選択</b> ボタンから一覧で選ぶこともできます。</p>
+                        <p>天体／宇宙機をマウス中ボタンクリックするか O キーで追跡対象に指定できます。画面右側の <b>追跡対象を選択</b> ボタンから一覧で選ぶこともできます。</p>
 
                         <h3 id="main-screen-filter">Filter</h3>
                         <p>Object Selector 上部の <b>Filter</b> を開くと、宇宙機や地上施設など、天体以外のオブジェクトを一覧から選んで表示・非表示にできます。非表示にしたオブジェクトは Object Selector と画面上のマーカーから除外され、設定はセーブデータに保存されます。</p>
@@ -153,7 +153,7 @@
                         <p>Home / End でも接近・後退、I / K / J / L でも回転できます。Page Up / Page Down は画角、Insert / Delete は露出を調整します。全操作は「<a href="#control-keys">Control Keys</a>」を参照してください。</p>
 
                         <h3 id="main-screen-navball">NavBall の見方</h3>
-                        <p>NavBall は、宇宙機の姿勢と基準方向を球面上に表示します。Prograde は進行方向、Retrograde はその反対、Normal / Antinormal は軌道面に垂直な方向、Radial-Out / Radial-In は親天体から見た真上／真下（Zenith / Nadir）を示します。Target / Antitarget はターゲットの方向とその反対、Maneuver は設定した噴射方向です。</p>
+                        <p>NavBall は、宇宙機の姿勢と基準方向を球面上に表示します。Prograde は進行方向、Retrograde はその反対、Normal / Antinormal は軌道面に垂直な方向、Radial-Out / Radial-In は親天体から見た真上／真下（Zenith / Nadir）を示します。Target / Antitarget は追跡対象の方向とその反対、Maneuver は設定した噴射方向です。</p>
                         <p>Prograde / Retrograde などの速度基準マーカーは、<b>軌道投入前は対気速度基準、軌道投入後は慣性速度基準</b>です。軌道投入の判定は、近点高度が親天体の大気圏界面（カーマンライン）を超えたときに行われます。この切り替えは SAS の姿勢目標および軌道線の表示基準と一致します。</p>
                         <p>各方向の用途は「<a href="#launch-sas">SAS（姿勢自動保持）</a>」を参照してください。</p>
 
@@ -189,7 +189,7 @@
                         </table>
                         <p>切り替わるタイミングは「近点高度が大気圏界面（カーマンライン）を超えたとき」で、これは軌道投入の判定と同じです。<a href="#main-screen-navball">NavBall</a> の Prograde などのマーカーの基準も、これと同時に対気基準から慣性基準へ切り替わります。</p>
                         <p>複数のオブジェクトの軌道線が重なる場合は、色で対象を識別できます。</p>
-                        <img src="./img/orbit-line-colors-jp.jpg" alt="選択中、ターゲット、ホバー中、その他のオブジェクトの軌道線を色分けしたMap View">
+                        <img src="./img/orbit-line-colors-jp.jpg" alt="選択中、追跡対象、ホバー中、その他のオブジェクトの軌道線を色分けしたMap View">
                         <table class="desc">
                             <thead>
                                 <tr>
@@ -204,7 +204,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-tracking"></span>黄</td>
-                                    <td>ターゲット</td>
+                                    <td>追跡対象</td>
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-hover"></span>赤</td>
@@ -212,7 +212,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-other"></span>その他</td>
-                                    <td>選択中・ターゲット・ホバー中のいずれにも該当しないオブジェクト</td>
+                                    <td>選択中・追跡対象・ホバー中のいずれにも該当しないオブジェクト</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -657,11 +657,11 @@
                                 </tr>
                                 <tr>
                                     <td>Target</td>
-                                    <td>ターゲットに指定したオブジェクトの方向。</td>
+                                    <td>追跡対象に指定したオブジェクトの方向。</td>
                                 </tr>
                                 <tr>
                                     <td>Antitarget</td>
-                                    <td>ターゲットの反対方向。</td>
+                                    <td>追跡対象の反対方向。</td>
                                 </tr>
                                 <tr>
                                     <td>Maneuver</td>
@@ -991,7 +991,7 @@
                                     <td>-</td>
                                 </tr>
                                 <tr>
-                                    <td>ターゲットに指定</td>
+                                    <td>追跡対象に指定</td>
                                     <td>O</td>
                                     <td>一覧上で右クリック</td>
                                     <td>Y ボタン</td>
@@ -1418,7 +1418,7 @@
                                 </tr>
                                 <tr>
                                     <td>NavBall</td>
-                                    <td>宇宙機の姿勢と、進行方向、軌道面、ターゲットなどの基準方向を球面上に示す計器です。</td>
+                                    <td>宇宙機の姿勢と、進行方向、軌道面、追跡対象などの基準方向を球面上に示す計器です。</td>
                                 </tr>
                                 <tr>
                                     <td>SAS</td>
@@ -1438,7 +1438,7 @@
                                 </tr>
                                 <tr>
                                     <td>Target / Antitarget</td>
-                                    <td>ターゲットへ向かう方向と、その反対方向です。</td>
+                                    <td>追跡対象へ向かう方向と、その反対方向です。</td>
                                 </tr>
                                 <tr>
                                     <td>Maneuver</td>

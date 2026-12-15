@@ -26,7 +26,7 @@
                                 <li><a href="#main-screen-time-controls">Time Controls</a></li>
                                 <li><a href="#main-screen-spacecraft-controls">Commandes du vaisseau</a></li>
                                 <li><a href="#main-screen-selected-object-information">Objet sélectionné</a></li>
-                                <li><a href="#main-screen-tracking-object-information">Objet suivi</a></li>
+                                <li><a href="#main-screen-tracking-object-information">Cible</a></li>
                                 <li><a href="#main-screen-filter">Filter</a></li>
                                 <li><a href="#main-screen-camera-controls">Camera Controls</a></li>
                                 <li><a href="#main-screen-navball">Lire le NavBall</a></li>
@@ -105,7 +105,7 @@
 
                         <h3 id="main-screen-object-selector">Object Selector</h3>
                         <p>Cliquez avec le bouton gauche sur une entrée de la liste à gauche de l'écran pour changer d'objet sélectionné.<br />
-                            Un clic du bouton du milieu définit un objet comme cible de suivi.</p>
+                            Un clic du bouton du milieu définit un objet comme cible.</p>
 
                         <h3 id="main-screen-time-controls">Time Controls</h3>
                         <p>
@@ -124,24 +124,24 @@
                         <p>En haut à droite s'affichent les informations sur le corps céleste, le vaisseau ou l'installation au sol actuellement sélectionné. L'objet sélectionné est celui que la caméra regarde ; s'il s'agit d'un vaisseau, il sert aussi de référence pour le pilotage et pour la limite d'accélération du temps.</p>
                         <p>Pour les corps célestes et les objets en orbite, vous pouvez consulter des données orbitales telles que l'apoapside et la périapside, le demi-grand axe, l'excentricité, l'inclinaison, la période orbitale et la vitesse. Près du sol s'affichent la latitude, la longitude et l'altitude au-dessus du niveau de la mer ; pour les vaisseaux s'ajoutent les vitesses et altitudes propres à la phase de vol en cours. Les valeurs affichées dépendent du type d'objet.</p>
 
-                        <h3 id="main-screen-tracking-object-information">Objet suivi</h3>
-                        <p>Dès que vous définissez une cible de suivi, les valeurs relatives à l'objet sélectionné apparaissent en bas à droite. Distance, différence d'altitude, vitesse d'approche, angle de croisement, angle de phase et grandeurs similaires vous permettent d'évaluer un rendez-vous ou une approche. Les valeurs impossibles à calculer sont affichées comme <b>n/a</b>.</p>
+                        <h3 id="main-screen-tracking-object-information">Cible</h3>
+                        <p>Dès que vous définissez une cible, les valeurs relatives à l'objet sélectionné apparaissent en bas à droite. Distance, différence d'altitude, vitesse d'approche, angle de croisement, angle de phase et grandeurs similaires vous permettent d'évaluer un rendez-vous ou une approche. Les valeurs impossibles à calculer sont affichées comme <b>n/a</b>.</p>
                         <p>Les boutons ont les fonctions suivantes.</p>
                         <table class="desc">
                             <tbody>
-                                <tr><td>Centrer la vue</td><td>Oriente la caméra vers la cible de suivi.</td></tr>
-                                <tr><td>Afficher les détails</td><td>Ouvre les informations détaillées sur la cible de suivi.</td></tr>
-                                <tr><td>Arrêter le suivi</td><td>Met fin au suivi de la cible actuelle.</td></tr>
+                                <tr><td>Centrer la vue</td><td>Oriente la caméra vers la cible.</td></tr>
+                                <tr><td>Afficher les détails</td><td>Ouvre les informations détaillées sur la cible.</td></tr>
+                                <tr><td>Retirer la cible</td><td>Retire la cible actuelle.</td></tr>
                             </tbody>
                         </table>
-                        <p>Un clic du bouton du milieu sur un corps céleste ou un vaisseau — ou la touche O — démarre le suivi.</p>
+                        <p>Un clic du bouton du milieu sur un corps céleste ou un vaisseau — ou la touche O — le définit comme cible. Vous pouvez aussi le choisir dans une liste avec le bouton <b>Choisir la cible</b> à droite de l'écran.</p>
 
                         <h3 id="main-screen-filter">Filter</h3>
                         <p>Ouvrez <b>Filter</b> en haut de l'Object Selector pour choisir quels objets autres que les corps célestes — vaisseaux, installations au sol, etc. — sont affichés ou masqués. Les objets masqués disparaissent de l'Object Selector et des marqueurs à l'écran ; le réglage est conservé dans la sauvegarde.</p>
                         <p>Les objets qui ne sont pas encore disponibles dans votre progression, ou dont l'heure de lancement prévue n'est pas atteinte, n'apparaissent même pas dans la liste du filtre.</p>
 
                         <h3 id="main-screen-camera-controls">Camera Controls</h3>
-                        <p>Les réglages de la caméra s'ouvrent depuis <b>Camera Control</b> en haut de l'écran. Commandes de base : glisser avec le bouton droit fait pivoter, glisser avec le bouton du milieu déplace, la molette rapproche ou éloigne. La touche V (ou le bouton du milieu avec le bouton droit) change de mode de caméra.</p>
+                        <p>Les réglages de la caméra s'ouvrent depuis <b>Camera Control</b> en haut de l'écran. Commandes de base : glisser avec le bouton droit fait pivoter, glisser avec le bouton du milieu (ou glisser avec le bouton gauche en maintenant Alt) déplace, la molette rapproche ou éloigne. La touche V (ou le bouton du milieu avec le bouton droit) change de mode de caméra.</p>
                         <table class="desc">
                             <thead><tr><th>Mode</th><th>Description</th></tr></thead>
                             <tbody>
@@ -153,7 +153,7 @@
                         <p>Origine / Fin rapprochent et éloignent aussi la caméra, I / K / J / L la font également pivoter. Page préc. / Page suiv. règlent le champ de vision, Inser / Suppr l'exposition. Pour toutes les commandes, voir «<a href="#control-keys">Control Keys</a> ».</p>
 
                         <h3 id="main-screen-navball">Lire le NavBall</h3>
-                        <p>Le NavBall montre l'attitude du vaisseau et un ensemble de directions de référence sur une sphère. Prograde est la direction du déplacement, Retrograde son opposé ; Normal / Antinormal sont perpendiculaires au plan orbital ; Radial-Out / Radial-In pointent droit vers le haut et droit vers le bas depuis le corps central (Zénith / Nadir). Target / Antitarget pointent vers la cible de suivi et à l'opposé, et Maneuver est la direction de poussée que vous avez définie.</p>
+                        <p>Le NavBall montre l'attitude du vaisseau et un ensemble de directions de référence sur une sphère. Prograde est la direction du déplacement, Retrograde son opposé ; Normal / Antinormal sont perpendiculaires au plan orbital ; Radial-Out / Radial-In pointent droit vers le haut et droit vers le bas depuis le corps central (Zénith / Nadir). Target / Antitarget pointent vers la cible et à l'opposé, et Maneuver est la direction de poussée que vous avez définie.</p>
                         <p>Les marqueurs liés à la vitesse, comme Prograde et Retrograde, se réfèrent <b>à la vitesse par rapport à l'air avant l'insertion orbitale, et à la vitesse inertielle après</b>. L'insertion orbitale est considérée comme atteinte dès que l'altitude de la périapside dépasse la limite de l'atmosphère du corps central (la ligne de Kármán). Le même basculement s'applique aux cibles d'attitude du SAS et au référentiel dans lequel sont tracées les lignes d'orbite.</p>
                         <p>Pour l'usage de chaque direction, voir «<a href="#launch-sas">SAS (stabilisation d'attitude)</a> ».</p>
 
@@ -189,7 +189,7 @@
                         </table>
                         <p>Le basculement se produit « dès que l'altitude de la périapside dépasse la limite de l'atmosphère (la ligne de Kármán) », c'est-à-dire selon le même critère que l'insertion orbitale. Au même moment, la référence des marqueurs comme Prograde sur le <a href="#main-screen-navball">NavBall</a> passe elle aussi de la vitesse air à la vitesse inertielle.</p>
                         <p>Lorsque les lignes d'orbite de plusieurs objets se superposent, la couleur permet de les distinguer.</p>
-                        <img src="./img/orbit-line-colors-en.jpg" alt="Map View avec les lignes d'orbite de l'objet sélectionné, de l'objet suivi, de l'objet survolé et des autres, en couleurs différentes">
+                        <img src="./img/orbit-line-colors-en.jpg" alt="Map View avec les lignes d'orbite de l'objet sélectionné, de la cible, de l'objet survolé et des autres, en couleurs différentes">
                         <table class="desc">
                             <thead>
                                 <tr>
@@ -204,7 +204,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-tracking"></span>Jaune</td>
-                                    <td>L'objet suivi</td>
+                                    <td>La cible</td>
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-hover"></span>Rouge</td>
@@ -212,7 +212,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-other"></span>Autres</td>
-                                    <td>Les objets qui ne sont ni sélectionnés, ni suivis, ni survolés</td>
+                                    <td>Les objets qui ne sont ni sélectionnés, ni cible, ni survolés</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -411,7 +411,7 @@
                         <h4>Paramètre de séquence de lancement</h4>
                         <p>Ils définissent les valeurs visées par le lancement automatique. Les réglages sont conservés par lanceur et réutilisés la fois suivante.</p>
 
-                        <svg class="figure" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma d'une trajectoire de lancement : relation entre Tourner Démarrer, Tourner Complète, Pitchover Angle et l'altitude d'apoapside">
+                        <svg class="figure" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma d'une trajectoire de lancement : relation entre Alt. début virage, Alt. fin virage, Tangage initial et l'altitude d'apoapside">
                             <defs>
                                 <marker id="launch-arrow-green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
                                     <path d="M 0 0 L 8 4 L 0 8 z" fill="#00d060" />
@@ -432,16 +432,16 @@
                             <circle cx="120" cy="250" r="5" fill="#ffcc00" />
                             <line x1="45" y1="250" x2="120" y2="250" stroke="#ffcc00" stroke-dasharray="5,4" />
                             <line x1="45" y1="335" x2="45" y2="250" stroke="#aaa" marker-end="url(#launch-arrow-gray)" />
-                            <text x="54" y="288" fill="#ffcc00" font-size="14">Tourner Démarrer</text>
+                            <text x="54" y="288" fill="#ffcc00" font-size="14">Alt. début virage</text>
 
                             <circle cx="270" cy="74" r="5" fill="#ff9800" />
                             <line x1="45" y1="74" x2="270" y2="74" stroke="#ff9800" stroke-dasharray="5,4" />
                             <line x1="45" y1="246" x2="45" y2="74" stroke="#aaa" marker-end="url(#launch-arrow-gray)" />
-                            <text x="54" y="102" fill="#ff9800" font-size="14">Tourner Complète</text>
+                            <text x="54" y="102" fill="#ff9800" font-size="14">Alt. fin virage</text>
 
                             <line x1="120" y1="250" x2="120" y2="205" stroke="#888" stroke-dasharray="4,3" />
                             <path d="M 120 222 A 28 28 0 0 1 135 228" fill="none" stroke="#5bc0eb" stroke-width="2" />
-                            <text x="142" y="218" fill="#5bc0eb" font-size="14">Pitchover Angle</text>
+                            <text x="142" y="218" fill="#5bc0eb" font-size="14">Tangage initial</text>
 
                             <circle cx="628" cy="50" r="6" fill="#f06" />
                             <line x1="628" y1="50" x2="628" y2="25" stroke="#f06" />
@@ -487,15 +487,15 @@
                                     <td>La direction horizontale vers laquelle le véhicule s'incline après le décollage. Elle s'exprime par 0° pour le nord, 90° pour l'est, 180° pour le sud et 270° pour l'ouest. La latitude du site de lancement et l'azimut déterminent ensemble l'inclinaison orbitale accessible.</td>
                                 </tr>
                                 <tr>
-                                    <td>Tourner Démarrer</td>
+                                    <td>Alt. début virage</td>
                                     <td>L'altitude à laquelle commence le virage gravitationnel. Jusque-là, le véhicule monte presque à la verticale, puis effectue un roulis pour s'aligner sur l'azimut et commence à s'incliner progressivement.</td>
                                 </tr>
                                 <tr>
-                                    <td>Tourner Complète</td>
+                                    <td>Alt. fin virage</td>
                                     <td>L'altitude à laquelle se termine le virage gravitationnel. Le véhicule se rapproche progressivement de l'horizontale à mesure qu'il s'en approche. Si l'apoapside de l'orbite prévue atteint d'abord l'altitude visée, le véhicule passe à ce moment-là à l'ajustement de l'apoapside.</td>
                                 </tr>
                                 <tr>
-                                    <td>Pitchover Angle</td>
+                                    <td>Tangage initial</td>
                                     <td>L'angle dont le véhicule s'écarte de la verticale au début du virage gravitationnel. Des valeurs proches de 0° amorcent le virage en douceur depuis une attitude presque verticale ; des valeurs plus élevées inclinent le véhicule bien plus tôt et plus fortement.</td>
                                 </tr>
                                 <tr>
@@ -915,7 +915,7 @@
                                 <tr>
                                     <td>Déplacement de la caméra</td>
                                     <td>-</td>
-                                    <td>Bouton du milieu + glisser</td>
+                                    <td>Bouton du milieu + glisser<br />Bouton gauche + Alt + glisser</td>
                                     <td>-</td>
                                 </tr>
                                 <tr>
@@ -991,7 +991,7 @@
                                     <td>-</td>
                                 </tr>
                                 <tr>
-                                    <td>Démarrer le suivi</td>
+                                    <td>Définir comme cible</td>
                                     <td>O</td>
                                     <td>Clic droit dans la liste</td>
                                     <td>Bouton Y</td>
@@ -1438,7 +1438,7 @@
                                 </tr>
                                 <tr>
                                     <td>Target / Antitarget</td>
-                                    <td>La direction de la cible de suivi et son opposé.</td>
+                                    <td>La direction de la cible et son opposé.</td>
                                 </tr>
                                 <tr>
                                     <td>Maneuver</td>

@@ -26,7 +26,7 @@
                                 <li><a href="#main-screen-time-controls">Time Controls</a></li>
                                 <li><a href="#main-screen-spacecraft-controls">Pannello di controllo del veicolo</a></li>
                                 <li><a href="#main-screen-selected-object-information">Oggetto selezionato</a></li>
-                                <li><a href="#main-screen-tracking-object-information">Oggetto tracciato</a></li>
+                                <li><a href="#main-screen-tracking-object-information">Bersaglio</a></li>
                                 <li><a href="#main-screen-filter">Filter</a></li>
                                 <li><a href="#main-screen-camera-controls">Camera Controls</a></li>
                                 <li><a href="#main-screen-navball">Come leggere il NavBall</a></li>
@@ -105,7 +105,7 @@
 
                         <h3 id="main-screen-object-selector">Object Selector</h3>
                         <p>Fai clic con il tasto sinistro su una voce dell'elenco a sinistra dello schermo per cambiare l'oggetto selezionato.<br />
-                            Fai clic con il tasto centrale su un oggetto per impostarlo come bersaglio di tracciamento.</p>
+                            Fai clic con il tasto centrale su un oggetto per impostarlo come bersaglio.</p>
 
                         <h3 id="main-screen-time-controls">Time Controls</h3>
                         <p>
@@ -124,24 +124,24 @@
                         <p>In alto a destra sullo schermo compaiono le informazioni sul corpo celeste, sul veicolo spaziale o sull'impianto a terra selezionato. L'oggetto selezionato è quello che la telecamera inquadra e, se si tratta di un veicolo, è anche il riferimento per i comandi di volo e per il limite di accelerazione del tempo.</p>
                         <p>Per i corpi celesti e per gli oggetti in orbita puoi consultare dati orbitali come apoapside e periapside, semiasse maggiore, eccentricità, inclinazione, periodo orbitale e velocità. Vicino al suolo compaiono latitudine, longitudine e quota sul livello del mare, e per i veicoli anche le velocità e le quote proprie della fase di volo. I dati mostrati dipendono dal tipo di oggetto.</p>
 
-                        <h3 id="main-screen-tracking-object-information">Oggetto tracciato</h3>
-                        <p>Impostando un bersaglio di tracciamento, in basso a destra sullo schermo compaiono le informazioni relative all'oggetto selezionato. Distanza, differenza di quota, velocità di avvicinamento, angolo di incrocio, angolo di fase e valori simili ti permettono di valutare un rendez-vous o un avvicinamento. I valori che non si possono calcolare sono mostrati come <b>n/a</b>.</p>
+                        <h3 id="main-screen-tracking-object-information">Bersaglio</h3>
+                        <p>Impostando un bersaglio, in basso a destra sullo schermo compaiono le informazioni relative all'oggetto selezionato. Distanza, differenza di quota, velocità di avvicinamento, angolo di incrocio, angolo di fase e valori simili ti permettono di valutare un rendez-vous o un avvicinamento. I valori che non si possono calcolare sono mostrati come <b>n/a</b>.</p>
                         <p>I pulsanti funzionano così.</p>
                         <table class="desc">
                             <tbody>
-                                <tr><td>Inquadra</td><td>Sposta l'inquadratura della telecamera sul bersaglio di tracciamento.</td></tr>
-                                <tr><td>Mostra dettagli</td><td>Apre le informazioni dettagliate sul bersaglio di tracciamento.</td></tr>
-                                <tr><td>Interrompi tracciamento</td><td>Smette di seguire il bersaglio attuale.</td></tr>
+                                <tr><td>Inquadra</td><td>Sposta l'inquadratura della telecamera sul bersaglio.</td></tr>
+                                <tr><td>Mostra dettagli</td><td>Apre le informazioni dettagliate sul bersaglio.</td></tr>
+                                <tr><td>Rimuovi bersaglio</td><td>Rimuove il bersaglio attuale.</td></tr>
                             </tbody>
                         </table>
-                        <p>Fai clic con il tasto centrale su un corpo celeste o su un veicolo, oppure premi il tasto O, per iniziare a seguirlo.</p>
+                        <p>Fai clic con il tasto centrale su un corpo celeste o su un veicolo, oppure premi il tasto O, per impostarlo come bersaglio. Puoi anche sceglierlo da un elenco con il pulsante <b>Seleziona bersaglio</b> a destra dello schermo.</p>
 
                         <h3 id="main-screen-filter">Filter</h3>
                         <p>Apri <b>Filter</b> in cima all'Object Selector per scegliere quali oggetti non celesti, come veicoli spaziali e impianti a terra, vengono mostrati o nascosti. Gli oggetti nascosti spariscono dall'Object Selector e dai marcatori sullo schermo, e l'impostazione viene salvata nei dati di gioco.</p>
                         <p>Gli oggetti non ancora disponibili nel tuo avanzamento, o la cui ora di lancio prevista non è ancora arrivata, non compaiono nemmeno nell'elenco del filtro.</p>
 
                         <h3 id="main-screen-camera-controls">Camera Controls</h3>
-                        <p>Le impostazioni della telecamera si aprono da <b>Camera Control</b> in cima allo schermo. I comandi di base sono: trascinare con il tasto destro per ruotare, trascinare con quello centrale per traslare e la rotellina del mouse per avvicinarsi o allontanarsi. Premi V (o il tasto centrale insieme al destro) per cambiare modalità di telecamera.</p>
+                        <p>Le impostazioni della telecamera si aprono da <b>Camera Control</b> in cima allo schermo. I comandi di base sono: trascinare con il tasto destro per ruotare, trascinare con quello centrale (o trascinare con il sinistro tenendo premuto Alt) per traslare e la rotellina del mouse per avvicinarsi o allontanarsi. Premi V (o il tasto centrale insieme al destro) per cambiare modalità di telecamera.</p>
                         <table class="desc">
                             <thead><tr><th>Modalità</th><th>Descrizione</th></tr></thead>
                             <tbody>
@@ -153,7 +153,7 @@
                         <p>Anche Home / End avvicinano e allontanano la telecamera, e anche I / K / J / L la ruotano. Page Up / Page Down regolano il campo visivo e Insert / Delete regolano l'esposizione. Per tutti i comandi vedi «<a href="#control-keys">Control Keys</a>».</p>
 
                         <h3 id="main-screen-navball">Come leggere il NavBall</h3>
-                        <p>Il NavBall mostra l'assetto del veicolo e una serie di direzioni di riferimento su una sfera. Prograde è la direzione di marcia e Retrograde quella opposta; Normal / Antinormal sono perpendicolari al piano orbitale; Radial-Out / Radial-In indicano il punto esattamente sopra e quello esattamente sotto visti dal corpo centrale (Zenith / Nadir). Target / Antitarget indicano il bersaglio di tracciamento e la direzione opposta, e Maneuver è la direzione di accensione che hai impostato.</p>
+                        <p>Il NavBall mostra l'assetto del veicolo e una serie di direzioni di riferimento su una sfera. Prograde è la direzione di marcia e Retrograde quella opposta; Normal / Antinormal sono perpendicolari al piano orbitale; Radial-Out / Radial-In indicano il punto esattamente sopra e quello esattamente sotto visti dal corpo centrale (Zenith / Nadir). Target / Antitarget indicano il bersaglio e la direzione opposta, e Maneuver è la direzione di accensione che hai impostato.</p>
                         <p>I marcatori basati sulla velocità, come Prograde e Retrograde, sono <b>riferiti alla velocità rispetto all'aria prima dell'immissione in orbita e alla velocità inerziale dopo</b>. L'immissione in orbita si considera avvenuta quando la quota del periapside supera il limite dell'atmosfera del corpo centrale (la linea di Kármán). Lo stesso passaggio vale per le direzioni del SAS e per il riferimento con cui vengono tracciate le linee d'orbita.</p>
                         <p>Per sapere a cosa serve ciascuna direzione vedi «<a href="#launch-sas">SAS (stabilizzazione d'assetto)</a>».</p>
 
@@ -189,7 +189,7 @@
                         </table>
                         <p>Il passaggio avviene «quando la quota del periapside supera il limite dell'atmosfera (la linea di Kármán)», cioè secondo lo stesso criterio dell'immissione in orbita. Nello stesso momento anche il riferimento dei marcatori come Prograde sul <a href="#main-screen-navball">NavBall</a> passa dalla velocità rispetto all'aria alla velocità inerziale.</p>
                         <p>Quando le linee d'orbita di più oggetti si sovrappongono, puoi distinguerle dal colore.</p>
-                        <img src="./img/orbit-line-colors-en.jpg" alt="Vista mappa con le linee d'orbita dell'oggetto selezionato, di quello tracciato, di quello sotto il puntatore e degli altri disegnate in colori diversi">
+                        <img src="./img/orbit-line-colors-en.jpg" alt="Vista mappa con le linee d'orbita dell'oggetto selezionato, del bersaglio, di quello sotto il puntatore e degli altri disegnate in colori diversi">
                         <table class="desc">
                             <thead>
                                 <tr>
@@ -204,7 +204,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-tracking"></span>Giallo</td>
-                                    <td>L'oggetto tracciato</td>
+                                    <td>Il bersaglio</td>
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-hover"></span>Rosso</td>
@@ -212,7 +212,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-other"></span>Altro</td>
-                                    <td>Oggetti che non sono né selezionati, né tracciati, né sotto il puntatore</td>
+                                    <td>Oggetti che non sono né selezionati, né bersaglio, né sotto il puntatore</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -408,10 +408,10 @@
 
                         <p>Scegli il vettore e il carico utile dagli elenchi a sinistra. La voce del vettore mostra il costo di lancio, quante volte ha volato e la data dell'ultimo volo. In cima allo schermo puoi rinominare il vettore e il carico utile e controllare il costo del lancio, i fondi attuali e i fondi dopo il lancio. Nella versione attuale puoi lanciare anche se i fondi dopo il lancio risulterebbero negativi.</p>
 
-                        <h4>Parametro sequenza di avvio</h4>
+                        <h4>Parametri sequenza di lancio</h4>
                         <p>Impostano gli obiettivi usati dal lancio automatico. I valori vengono salvati per ciascun vettore e riutilizzati la volta successiva che selezioni lo stesso.</p>
 
-                        <svg class="figure" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schema di una traiettoria di lancio che mostra il rapporto tra Start turno, Fine turno, Pitchover Angle e la quota dell'apogeo">
+                        <svg class="figure" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schema di una traiettoria di lancio che mostra il rapporto tra Quota inizio virata, Quota fine virata, Beccheggio iniz. e la quota dell'apogeo">
                             <defs>
                                 <marker id="launch-arrow-green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
                                     <path d="M 0 0 L 8 4 L 0 8 z" fill="#00d060" />
@@ -432,16 +432,16 @@
                             <circle cx="120" cy="250" r="5" fill="#ffcc00" />
                             <line x1="45" y1="250" x2="120" y2="250" stroke="#ffcc00" stroke-dasharray="5,4" />
                             <line x1="45" y1="335" x2="45" y2="250" stroke="#aaa" marker-end="url(#launch-arrow-gray)" />
-                            <text x="54" y="288" fill="#ffcc00" font-size="14">Start turno</text>
+                            <text x="54" y="288" fill="#ffcc00" font-size="14">Quota inizio virata</text>
 
                             <circle cx="270" cy="74" r="5" fill="#ff9800" />
                             <line x1="45" y1="74" x2="270" y2="74" stroke="#ff9800" stroke-dasharray="5,4" />
                             <line x1="45" y1="246" x2="45" y2="74" stroke="#aaa" marker-end="url(#launch-arrow-gray)" />
-                            <text x="54" y="102" fill="#ff9800" font-size="14">Fine turno</text>
+                            <text x="54" y="102" fill="#ff9800" font-size="14">Quota fine virata</text>
 
                             <line x1="120" y1="250" x2="120" y2="205" stroke="#888" stroke-dasharray="4,3" />
                             <path d="M 120 222 A 28 28 0 0 1 135 228" fill="none" stroke="#5bc0eb" stroke-width="2" />
-                            <text x="142" y="218" fill="#5bc0eb" font-size="14">Pitchover Angle</text>
+                            <text x="142" y="218" fill="#5bc0eb" font-size="14">Beccheggio iniz.</text>
 
                             <circle cx="628" cy="50" r="6" fill="#f06" />
                             <line x1="628" y1="50" x2="628" y2="25" stroke="#f06" />
@@ -487,15 +487,15 @@
                                     <td>La direzione orizzontale verso cui il veicolo si inclina dopo il decollo. Si indica con 0° per il nord, 90° per l'est, 180° per il sud e 270° per l'ovest. La latitudine del sito di lancio e l'azimut determinano insieme l'inclinazione orbitale raggiungibile.</td>
                                 </tr>
                                 <tr>
-                                    <td>Start turno</td>
+                                    <td>Quota inizio virata</td>
                                     <td>La quota a cui inizia la curva di gravità. Il veicolo sale quasi verticalmente fino a questa quota, poi ruota su sé stesso per allinearsi all'azimut e comincia a inclinarsi gradualmente.</td>
                                 </tr>
                                 <tr>
-                                    <td>Fine turno</td>
+                                    <td>Quota fine virata</td>
                                     <td>La quota a cui termina la curva di gravità. Il veicolo si avvicina gradualmente all'orizzontale man mano che si avvicina a questa quota. Se l'apoapside dell'orbita prevista raggiunge prima la quota obiettivo, il veicolo passa in quel momento alla regolazione dell'apoapside.</td>
                                 </tr>
                                 <tr>
-                                    <td>Pitchover Angle</td>
+                                    <td>Beccheggio iniz.</td>
                                     <td>L'angolo con cui il veicolo si scosta per la prima volta dalla verticale all'inizio della curva di gravità. I valori vicini a 0° avviano la curva dolcemente da un assetto quasi verticale; i valori maggiori inclinano il veicolo più decisamente già da una fase iniziale.</td>
                                 </tr>
                                 <tr>
@@ -915,7 +915,7 @@
                                 <tr>
                                     <td>Spostare la telecamera</td>
                                     <td>-</td>
-                                    <td>Tasto centrale + trascinare</td>
+                                    <td>Tasto centrale + trascinare<br />Tasto sinistro + Alt + trascinare</td>
                                     <td>-</td>
                                 </tr>
                                 <tr>
@@ -991,7 +991,7 @@
                                     <td>-</td>
                                 </tr>
                                 <tr>
-                                    <td>Iniziare a seguire</td>
+                                    <td>Imposta come bersaglio</td>
                                     <td>O</td>
                                     <td>Clic destro sull'elenco</td>
                                     <td>Tasto Y</td>
@@ -1438,7 +1438,7 @@
                                 </tr>
                                 <tr>
                                     <td>Target / Antitarget</td>
-                                    <td>La direzione del bersaglio di tracciamento e quella opposta.</td>
+                                    <td>La direzione del bersaglio e quella opposta.</td>
                                 </tr>
                                 <tr>
                                     <td>Maneuver</td>

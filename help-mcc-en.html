@@ -26,7 +26,7 @@
                                 <li><a href="#main-screen-time-controls">Time Controls</a></li>
                                 <li><a href="#main-screen-spacecraft-controls">Spacecraft Controls</a></li>
                                 <li><a href="#main-screen-selected-object-information">Selected Object Information</a></li>
-                                <li><a href="#main-screen-tracking-object-information">Tracking Object Information</a></li>
+                                <li><a href="#main-screen-tracking-object-information">Target Information</a></li>
                                 <li><a href="#main-screen-filter">Filter</a></li>
                                 <li><a href="#main-screen-camera-controls">Camera Controls</a></li>
                                 <li><a href="#main-screen-navball">Reading the NavBall</a></li>
@@ -105,7 +105,7 @@
 
                         <h3 id="main-screen-object-selector">Object Selector</h3>
                         <p>Left-click an entry in the list on the left of the screen to change which object is selected.<br />
-                            Middle-click an object to set it as your tracking target.</p>
+                            Middle-click an object to set it as your target.</p>
 
                         <h3 id="main-screen-time-controls">Time Controls</h3>
                         <p>
@@ -124,24 +124,24 @@
                         <p>The top right of the screen shows information about the currently selected celestial body, spacecraft or ground facility. The selected object is what the camera looks at, and when a spacecraft is selected it also becomes the reference for flight controls and for the time acceleration limit.</p>
                         <p>For celestial bodies and objects in orbit you can check orbital data such as apoapsis and periapsis, semi-major axis, eccentricity, inclination, orbital period and speed. Near the ground, latitude, longitude and altitude above sea level are shown, and for spacecraft the speeds and altitudes appropriate to the current phase of flight are shown as well. Which items appear depends on the type of object.</p>
 
-                        <h3 id="main-screen-tracking-object-information">Tracking Object Information</h3>
-                        <p>When you set a tracking target, information relative to the selected object appears at the bottom right of the screen. Distance, altitude difference, approach speed, crossing angle, phase angle and similar values let you judge a rendezvous or close approach. Items that cannot be calculated are shown as <b>n/a</b>.</p>
+                        <h3 id="main-screen-tracking-object-information">Target Information</h3>
+                        <p>When you set a target, information relative to the selected object appears at the bottom right of the screen. Distance, altitude difference, approach speed, crossing angle, phase angle and similar values let you judge a rendezvous or close approach. Items that cannot be calculated are shown as <b>n/a</b>.</p>
                         <p>The buttons work as follows.</p>
                         <table class="desc">
                             <tbody>
-                                <tr><td>Focus On</td><td>Switches the camera focus to the tracking target.</td></tr>
-                                <tr><td>View Details</td><td>Opens detailed information about the tracking target.</td></tr>
-                                <tr><td>End Tracking</td><td>Stops tracking the current target.</td></tr>
+                                <tr><td>Focus On</td><td>Switches the camera focus to the target.</td></tr>
+                                <tr><td>View Details</td><td>Opens detailed information about the target.</td></tr>
+                                <tr><td>Clear Target</td><td>Clears the current target.</td></tr>
                             </tbody>
                         </table>
-                        <p>Middle-click a celestial body or spacecraft, or press the O key, to start tracking it.</p>
+                        <p>Middle-click a celestial body or spacecraft, or press the O key, to set it as your target. You can also pick one from a list with the <b>Select Target</b> button on the right of the screen.</p>
 
                         <h3 id="main-screen-filter">Filter</h3>
                         <p>Open <b>Filter</b> at the top of the Object Selector to choose which non-celestial objects, such as spacecraft and ground facilities, are shown or hidden. Hidden objects are removed from the Object Selector and from the markers on screen, and the setting is stored in your save data.</p>
                         <p>Objects that are not yet available in your progress, or whose scheduled launch time has not been reached, do not appear in the filter list at all.</p>
 
                         <h3 id="main-screen-camera-controls">Camera Controls</h3>
-                        <p>Camera settings can be opened from <b>Camera Control</b> at the top of the screen. The basic controls are right-drag to rotate, middle-drag to pan, and the mouse wheel to move closer or further away. Press V (or the middle button together with the right button) to switch camera mode.</p>
+                        <p>Camera settings can be opened from <b>Camera Control</b> at the top of the screen. The basic controls are right-drag to rotate, middle-drag (or left-drag while holding Alt) to pan, and the mouse wheel to move closer or further away. Press V (or the middle button together with the right button) to switch camera mode.</p>
                         <table class="desc">
                             <thead><tr><th>Mode</th><th>Description</th></tr></thead>
                             <tbody>
@@ -153,7 +153,7 @@
                         <p>Home / End also move the camera closer and further away, and I / K / J / L also rotate it. Page Up / Page Down adjust the field of view, and Insert / Delete adjust the exposure. For every control, see "<a href="#control-keys">Control Keys</a>".</p>
 
                         <h3 id="main-screen-navball">Reading the NavBall</h3>
-                        <p>The NavBall shows the attitude of the spacecraft and a set of reference directions on a sphere. Prograde is the direction of travel and Retrograde is its opposite; Normal / Antinormal are perpendicular to the orbital plane; Radial-Out / Radial-In point straight up and straight down as seen from the parent body (Zenith / Nadir). Target / Antitarget point toward the tracking target and away from it, and Maneuver is the burn direction you have set.</p>
+                        <p>The NavBall shows the attitude of the spacecraft and a set of reference directions on a sphere. Prograde is the direction of travel and Retrograde is its opposite; Normal / Antinormal are perpendicular to the orbital plane; Radial-Out / Radial-In point straight up and straight down as seen from the parent body (Zenith / Nadir). Target / Antitarget point toward the target and away from it, and Maneuver is the burn direction you have set.</p>
                         <p>Velocity-based markers such as Prograde and Retrograde are <b>referenced to airspeed before orbital insertion, and to inertial velocity after it</b>. Orbital insertion is judged to have happened when the periapsis altitude rises above the parent body's atmospheric boundary (the Karman line). The same switch applies to the SAS attitude targets and to the reference frame used to draw the orbit lines.</p>
                         <p>For what each direction is used for, see "<a href="#launch-sas">SAS (Stability Augmentation System)</a>".</p>
 
@@ -189,7 +189,7 @@
                         </table>
                         <p>The switch happens "when the periapsis altitude rises above the atmospheric boundary (the Karman line)", which is the same test used for orbital insertion. At the same moment, the reference for the Prograde and other markers on the <a href="#main-screen-navball">NavBall</a> changes from airspeed to inertial velocity as well.</p>
                         <p>When the orbit lines of several objects overlap, you can tell them apart by colour.</p>
-                        <img src="./img/orbit-line-colors-en.jpg" alt="Map View with the orbit lines of the selected, tracked, hovered and other objects drawn in different colours">
+                        <img src="./img/orbit-line-colors-en.jpg" alt="Map View with the orbit lines of the selected object, the target, the hovered object and other objects drawn in different colours">
                         <table class="desc">
                             <thead>
                                 <tr>
@@ -204,7 +204,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-tracking"></span>Yellow</td>
-                                    <td>The tracking object</td>
+                                    <td>The target</td>
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-hover"></span>Red</td>
@@ -212,7 +212,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-other"></span>Other</td>
-                                    <td>Objects that are neither selected, tracked, nor hovered</td>
+                                    <td>Objects that are neither selected, the target, nor hovered</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -915,7 +915,7 @@
                                 <tr>
                                     <td>Camera Move</td>
                                     <td>-</td>
-                                    <td>MMB + Drag</td>
+                                    <td>MMB + Drag<br />LMB + Alt + Drag</td>
                                     <td>-</td>
                                 </tr>
                                 <tr>
@@ -991,7 +991,7 @@
                                     <td>-</td>
                                 </tr>
                                 <tr>
-                                    <td>Start Tracking</td>
+                                    <td>Set Target</td>
                                     <td>O</td>
                                     <td>RMB on the list</td>
                                     <td>Y button</td>
@@ -1438,7 +1438,7 @@
                                 </tr>
                                 <tr>
                                     <td>Target / Antitarget</td>
-                                    <td>The direction toward the tracking target, and its opposite.</td>
+                                    <td>The direction toward the target, and its opposite.</td>
                                 </tr>
                                 <tr>
                                     <td>Maneuver</td>

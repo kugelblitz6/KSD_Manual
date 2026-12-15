@@ -26,7 +26,7 @@
                                 <li><a href="#main-screen-time-controls">Time Controls</a></li>
                                 <li><a href="#main-screen-spacecraft-controls">Painel de controlo da nave</a></li>
                                 <li><a href="#main-screen-selected-object-information">Objeto selecionado</a></li>
-                                <li><a href="#main-screen-tracking-object-information">Objeto rastreado</a></li>
+                                <li><a href="#main-screen-tracking-object-information">Alvo</a></li>
                                 <li><a href="#main-screen-filter">Filter</a></li>
                                 <li><a href="#main-screen-camera-controls">Camera Controls</a></li>
                                 <li><a href="#main-screen-navball">Como ler o NavBall</a></li>
@@ -105,7 +105,7 @@
 
                         <h3 id="main-screen-object-selector">Object Selector</h3>
                         <p>Clique com o botão esquerdo numa entrada da lista do lado esquerdo do ecrã para mudar de objeto selecionado.<br />
-                            Clique com o botão do meio num objeto para o definir como alvo de rastreio.</p>
+                            Clique com o botão do meio num objeto para o definir como alvo.</p>
 
                         <h3 id="main-screen-time-controls">Time Controls</h3>
                         <p>
@@ -124,24 +124,24 @@
                         <p>No canto superior direito do ecrã são apresentadas informações sobre o corpo celeste, a nave ou a instalação em terra selecionados. O objeto selecionado é aquele para onde a câmara olha e, quando se trata de uma nave, é também a referência dos comandos de voo e do limite de aceleração do tempo.</p>
                         <p>Nos corpos celestes e nos objetos em órbita pode consultar dados orbitais como o apocentro e o pericentro, o semieixo maior, a excentricidade, a inclinação, o período orbital e a velocidade. Junto ao solo são apresentadas a latitude, a longitude e a altitude acima do nível do mar e, nas naves, também as velocidades e altitudes próprias da fase de voo. Os dados apresentados dependem do tipo de objeto.</p>
 
-                        <h3 id="main-screen-tracking-object-information">Objeto rastreado</h3>
-                        <p>Ao definir um alvo de rastreio, no canto inferior direito do ecrã aparecem as informações relativas ao objeto selecionado. A distância, a diferença de altitude, a velocidade de aproximação, o ângulo de cruzamento, o ângulo de fase e valores semelhantes permitem-lhe avaliar um encontro orbital ou uma aproximação. Os valores que não podem ser calculados são apresentados como <b>n/a</b>.</p>
+                        <h3 id="main-screen-tracking-object-information">Alvo</h3>
+                        <p>Ao definir um alvo, no canto inferior direito do ecrã aparecem as informações relativas ao objeto selecionado. A distância, a diferença de altitude, a velocidade de aproximação, o ângulo de cruzamento, o ângulo de fase e valores semelhantes permitem-lhe avaliar um encontro orbital ou uma aproximação. Os valores que não podem ser calculados são apresentados como <b>n/a</b>.</p>
                         <p>Os botões funcionam assim.</p>
                         <table class="desc">
                             <tbody>
-                                <tr><td>Focalizar</td><td>Muda o foco da câmara para o alvo de rastreio.</td></tr>
-                                <tr><td>Ver detalhes</td><td>Abre as informações detalhadas do alvo de rastreio.</td></tr>
-                                <tr><td>Parar rastreamento</td><td>Deixa de seguir o alvo atual.</td></tr>
+                                <tr><td>Focalizar</td><td>Muda o foco da câmara para o alvo.</td></tr>
+                                <tr><td>Ver detalhes</td><td>Abre as informações detalhadas do alvo.</td></tr>
+                                <tr><td>Remover alvo</td><td>Remove o alvo atual.</td></tr>
                             </tbody>
                         </table>
-                        <p>Clique com o botão do meio num corpo celeste ou numa nave, ou prima a tecla O, para começar a segui-lo.</p>
+                        <p>Clique com o botão do meio num corpo celeste ou numa nave, ou prima a tecla O, para o definir como alvo. Também pode escolhê-lo numa lista com o botão <b>Selecionar alvo</b> do lado direito do ecrã.</p>
 
                         <h3 id="main-screen-filter">Filter</h3>
                         <p>Abra <b>Filter</b> na parte superior do Object Selector para escolher que objetos não celestes, como naves e instalações em terra, são mostrados ou ocultados. Os objetos ocultados são retirados do Object Selector e dos marcadores no ecrã, e a definição é guardada nos seus dados de jogo.</p>
                         <p>Os objetos que ainda não estão disponíveis no seu progresso, ou cuja hora de lançamento prevista ainda não chegou, nem sequer aparecem na lista do filtro.</p>
 
                         <h3 id="main-screen-camera-controls">Camera Controls</h3>
-                        <p>As definições da câmara abrem-se a partir de <b>Camera Control</b> na parte superior do ecrã. Os controlos básicos são: arrastar com o botão direito para rodar, arrastar com o do meio para deslocar e a roda do rato para aproximar ou afastar. Prima V (ou o botão do meio em conjunto com o direito) para mudar de modo de câmara.</p>
+                        <p>As definições da câmara abrem-se a partir de <b>Camera Control</b> na parte superior do ecrã. Os controlos básicos são: arrastar com o botão direito para rodar, arrastar com o do meio (ou arrastar com o esquerdo mantendo Alt premida) para deslocar e a roda do rato para aproximar ou afastar. Prima V (ou o botão do meio em conjunto com o direito) para mudar de modo de câmara.</p>
                         <table class="desc">
                             <thead><tr><th>Modo</th><th>Descrição</th></tr></thead>
                             <tbody>
@@ -153,7 +153,7 @@
                         <p>Home / End também aproximam e afastam a câmara, e I / K / J / L também a rodam. Page Up / Page Down ajustam o campo de visão e Insert / Delete ajustam a exposição. Para todos os controlos, consulte «<a href="#control-keys">Control Keys</a>».</p>
 
                         <h3 id="main-screen-navball">Como ler o NavBall</h3>
-                        <p>O NavBall mostra a atitude da nave e um conjunto de direções de referência sobre uma esfera. Prograde é a direção de avanço e Retrograde a contrária; Normal / Antinormal são perpendiculares ao plano orbital; Radial-Out / Radial-In apontam mesmo para cima e mesmo para baixo vistos do corpo central (Zenith / Nadir). Target / Antitarget apontam para o alvo de rastreio e no sentido contrário, e Maneuver é a direção de queima que tiver definido.</p>
+                        <p>O NavBall mostra a atitude da nave e um conjunto de direções de referência sobre uma esfera. Prograde é a direção de avanço e Retrograde a contrária; Normal / Antinormal são perpendiculares ao plano orbital; Radial-Out / Radial-In apontam mesmo para cima e mesmo para baixo vistos do corpo central (Zenith / Nadir). Target / Antitarget apontam para o alvo e no sentido contrário, e Maneuver é a direção de queima que tiver definido.</p>
                         <p>Os marcadores baseados na velocidade, como Prograde e Retrograde, estão <b>referidos à velocidade em relação ao ar antes da inserção orbital e à velocidade inercial depois</b>. Considera-se concluída a inserção orbital quando a altitude do pericentro ultrapassa o limite da atmosfera do corpo central (a linha de Kármán). A mesma mudança aplica-se às direções do SAS e ao referencial com que são desenhadas as linhas de órbita.</p>
                         <p>Para saber para que serve cada direção, consulte «<a href="#launch-sas">SAS (estabilização de atitude)</a>».</p>
 
@@ -189,7 +189,7 @@
                         </table>
                         <p>A mudança ocorre «quando a altitude do pericentro ultrapassa o limite da atmosfera (a linha de Kármán)», ou seja, segundo o mesmo critério da inserção orbital. Nesse mesmo momento, a referência dos marcadores como Prograde no <a href="#main-screen-navball">NavBall</a> passa também da velocidade em relação ao ar para a velocidade inercial.</p>
                         <p>Quando as linhas de órbita de vários objetos se sobrepõem, pode distingui-las pela cor.</p>
-                        <img src="./img/orbit-line-colors-en.jpg" alt="Vista de mapa com as linhas de órbita do objeto selecionado, do seguido, do apontado com o rato e dos restantes desenhadas em cores diferentes">
+                        <img src="./img/orbit-line-colors-en.jpg" alt="Vista de mapa com as linhas de órbita do objeto selecionado, do alvo, do apontado com o rato e dos restantes desenhadas em cores diferentes">
                         <table class="desc">
                             <thead>
                                 <tr>
@@ -204,7 +204,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-tracking"></span>Amarelo</td>
-                                    <td>O objeto seguido</td>
+                                    <td>O alvo</td>
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-hover"></span>Vermelho</td>
@@ -212,7 +212,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-other"></span>Outros</td>
-                                    <td>Objetos que não estão selecionados, nem seguidos, nem apontados com o ponteiro</td>
+                                    <td>Objetos que não estão selecionados, nem alvo, nem apontados com o ponteiro</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -411,7 +411,7 @@
                         <h4>Parâmetro da sequência de lançamento</h4>
                         <p>Definem os alvos usados pelo lançamento automático. Os valores são guardados por veículo lançador e são reutilizados da próxima vez que selecionar o mesmo.</p>
 
-                        <svg class="figure" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema de uma trajetória de lançamento que mostra a relação entre Início do turno, Fim do turno, Pitchover Angle e a altitude de apogeu">
+                        <svg class="figure" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema de uma trajetória de lançamento que mostra a relação entre Alt. inicial da curva, Alt. final da curva, Arfagem inicial e a altitude de apogeu">
                             <defs>
                                 <marker id="launch-arrow-green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
                                     <path d="M 0 0 L 8 4 L 0 8 z" fill="#00d060" />
@@ -432,16 +432,16 @@
                             <circle cx="120" cy="250" r="5" fill="#ffcc00" />
                             <line x1="45" y1="250" x2="120" y2="250" stroke="#ffcc00" stroke-dasharray="5,4" />
                             <line x1="45" y1="335" x2="45" y2="250" stroke="#aaa" marker-end="url(#launch-arrow-gray)" />
-                            <text x="54" y="288" fill="#ffcc00" font-size="14">Início do turno</text>
+                            <text x="54" y="288" fill="#ffcc00" font-size="14">Alt. inicial da curva</text>
 
                             <circle cx="270" cy="74" r="5" fill="#ff9800" />
                             <line x1="45" y1="74" x2="270" y2="74" stroke="#ff9800" stroke-dasharray="5,4" />
                             <line x1="45" y1="246" x2="45" y2="74" stroke="#aaa" marker-end="url(#launch-arrow-gray)" />
-                            <text x="54" y="102" fill="#ff9800" font-size="14">Fim do turno</text>
+                            <text x="54" y="102" fill="#ff9800" font-size="14">Alt. final da curva</text>
 
                             <line x1="120" y1="250" x2="120" y2="205" stroke="#888" stroke-dasharray="4,3" />
                             <path d="M 120 222 A 28 28 0 0 1 135 228" fill="none" stroke="#5bc0eb" stroke-width="2" />
-                            <text x="142" y="218" fill="#5bc0eb" font-size="14">Pitchover Angle</text>
+                            <text x="142" y="218" fill="#5bc0eb" font-size="14">Arfagem inicial</text>
 
                             <circle cx="628" cy="50" r="6" fill="#f06" />
                             <line x1="628" y1="50" x2="628" y2="25" stroke="#f06" />
@@ -487,15 +487,15 @@
                                     <td>A direção horizontal para a qual o veículo se inclina depois da descolagem. É indicada com 0° para norte, 90° para este, 180° para sul e 270° para oeste. A latitude do local de lançamento e o azimute determinam em conjunto a inclinação orbital que consegue alcançar.</td>
                                 </tr>
                                 <tr>
-                                    <td>Início do turno</td>
+                                    <td>Alt. inicial da curva</td>
                                     <td>A altitude a que começa a curva gravitacional. O veículo sobe quase na vertical até esta altitude, depois roda sobre o seu eixo para se alinhar com o azimute e começa a inclinar-se pouco a pouco.</td>
                                 </tr>
                                 <tr>
-                                    <td>Fim do turno</td>
+                                    <td>Alt. final da curva</td>
                                     <td>A altitude a que termina a curva gravitacional. O veículo vai-se aproximando da horizontal à medida que se aproxima desta altitude. Se o apocentro da órbita prevista atingir primeiro a altitude alvo, o veículo passa nesse momento ao ajuste do apocentro.</td>
                                 </tr>
                                 <tr>
-                                    <td>Pitchover Angle</td>
+                                    <td>Arfagem inicial</td>
                                     <td>O ângulo com que o veículo se afasta pela primeira vez da vertical ao começar a curva gravitacional. Os valores próximos de 0° iniciam a curva suavemente a partir de uma atitude quase vertical; os valores maiores inclinam o veículo com mais força desde uma fase inicial.</td>
                                 </tr>
                                 <tr>
@@ -915,7 +915,7 @@
                                 <tr>
                                     <td>Deslocar a câmara</td>
                                     <td>-</td>
-                                    <td>Botão do meio + arrastar</td>
+                                    <td>Botão do meio + arrastar<br />Botão esquerdo + Alt + arrastar</td>
                                     <td>-</td>
                                 </tr>
                                 <tr>
@@ -991,7 +991,7 @@
                                     <td>-</td>
                                 </tr>
                                 <tr>
-                                    <td>Começar a seguir</td>
+                                    <td>Definir como alvo</td>
                                     <td>O</td>
                                     <td>Clique direito na lista</td>
                                     <td>Botão Y</td>
@@ -1438,7 +1438,7 @@
                                 </tr>
                                 <tr>
                                     <td>Target / Antitarget</td>
-                                    <td>A direção para o alvo de rastreio e a contrária.</td>
+                                    <td>A direção para o alvo e a contrária.</td>
                                 </tr>
                                 <tr>
                                     <td>Maneuver</td>

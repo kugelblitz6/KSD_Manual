@@ -26,7 +26,7 @@
                                 <li><a href="#main-screen-time-controls">Time Controls</a></li>
                                 <li><a href="#main-screen-spacecraft-controls">航天器操作面板</a></li>
                                 <li><a href="#main-screen-selected-object-information">选中对象信息</a></li>
-                                <li><a href="#main-screen-tracking-object-information">追踪对象信息</a></li>
+                                <li><a href="#main-screen-tracking-object-information">目标信息</a></li>
                                 <li><a href="#main-screen-filter">Filter</a></li>
                                 <li><a href="#main-screen-camera-controls">Camera Controls</a></li>
                                 <li><a href="#main-screen-navball">NavBall 的看法</a></li>
@@ -105,7 +105,7 @@
 
                         <h3 id="main-screen-object-selector">Object Selector</h3>
                         <p>用鼠标左键点击画面左侧列表中的条目，即可切换选中的对象。<br />
-                            用鼠标中键点击对象，可将其设为追踪目标。</p>
+                            用鼠标中键点击对象，可将其设为目标。</p>
 
                         <h3 id="main-screen-time-controls">Time Controls</h3>
                         <p>
@@ -118,30 +118,30 @@
                         <h3 id="main-screen-spacecraft-controls">航天器操作面板</h3>
                         <img src="./img/spacecraft-controls-navball-en.jpg" alt="选中可操作的航天器后显示航天器操作面板和 NavBall 的画面">
                         <p>选中可操作的航天器后，会打开航天器操作面板。面板上集中了飞行所需的操作，例如 SAS（姿态自动保持）、姿态目标和分级分离等。</p>
-                        <p>若要直接操纵航天器，请切换到操纵模式。用键盘控制风门和姿态的方法请参阅“<a href="#launch-manual-control">手动操纵</a>”，SAS 的各个模式请参阅“<a href="#launch-sas">SAS（姿态自动保持）</a>”。</p>
+                        <p>若要直接操纵航天器，请切换到操纵模式。用键盘控制油门和姿态的方法请参阅“<a href="#launch-manual-control">手动操纵</a>”，SAS 的各个模式请参阅“<a href="#launch-sas">SAS（姿态自动保持）</a>”。</p>
 
                         <h3 id="main-screen-selected-object-information">选中对象信息</h3>
                         <p>画面右上方会显示当前选中的天体、航天器或地面设施的信息。选中对象是摄像机的注视目标；选中航天器时，它还会成为飞行操作和时间加速上限的判定基准。</p>
                         <p>对于天体和轨道上的对象，可以查看远拱点与近拱点、轨道半长轴、轨道偏心率、轨道倾角、轨道周期、速度等轨道信息。在地面附近会显示纬度、经度和海拔高度，对航天器还会显示与飞行状态相应的速度和高度。显示项目因对象种类而异。</p>
 
-                        <h3 id="main-screen-tracking-object-information">追踪对象信息</h3>
-                        <p>指定追踪目标后，画面右下方会显示相对于选中对象的信息。距离、高度差、接近速度、交叉角、相位角等数值可用来判断交会或接近的情况。无法计算的项目会显示为 <b>n/a</b>。</p>
+                        <h3 id="main-screen-tracking-object-information">目标信息</h3>
+                        <p>指定目标后，画面右下方会显示相对于选中对象的信息。距离、高度差、接近速度、交叉角、相位角等数值可用来判断交会或接近的情况。无法计算的项目会显示为 <b>n/a</b>。</p>
                         <p>此外，各按钮的功能如下。</p>
                         <table class="desc">
                             <tbody>
-                                <tr><td>聚焦</td><td>把注视目标切换到追踪目标。</td></tr>
-                                <tr><td>查看详情</td><td>打开追踪目标的详细信息。</td></tr>
-                                <tr><td>结束追踪</td><td>结束当前的追踪。</td></tr>
+                                <tr><td>聚焦</td><td>把注视对象切换到目标。</td></tr>
+                                <tr><td>查看详情</td><td>打开目标的详细信息。</td></tr>
+                                <tr><td>清除目标</td><td>清除当前的目标。</td></tr>
                             </tbody>
                         </table>
-                        <p>用鼠标中键点击天体或航天器，或者按 O 键，即可开始追踪。</p>
+                        <p>用鼠标中键点击天体或航天器，或者按 O 键，即可将其设为目标。也可以通过画面右侧的 <b>选择目标</b> 按钮从列表中选择。</p>
 
                         <h3 id="main-screen-filter">Filter</h3>
                         <p>打开 Object Selector 上方的 <b>Filter</b>，即可从列表中选择航天器、地面设施等非天体对象并设置其显示或隐藏。隐藏的对象会从 Object Selector 和画面上的标记中排除，该设置会保存到存档数据中。</p>
                         <p>因游戏进度尚未解锁的对象，以及尚未到达预定发射时刻的对象，不会出现在筛选列表中。</p>
 
                         <h3 id="main-screen-camera-controls">Camera Controls</h3>
-                        <p>从画面上方的 <b>Camera Control</b> 可以打开摄像机设置。基本操作为：右键拖动旋转，中键拖动平移，滚轮拉近或拉远。按 V 键（或同时按下中键和右键）切换摄像机模式。</p>
+                        <p>从画面上方的 <b>Camera Control</b> 可以打开摄像机设置。基本操作为：右键拖动旋转，中键拖动（或按住 Alt 左键拖动）平移，滚轮拉近或拉远。按 V 键（或同时按下中键和右键）切换摄像机模式。</p>
                         <table class="desc">
                             <thead><tr><th>模式</th><th>说明</th></tr></thead>
                             <tbody>
@@ -153,7 +153,7 @@
                         <p>Home / End 也可以拉近和拉远，I / K / J / L 也可以旋转。Page Up / Page Down 调整视角，Insert / Delete 调整曝光。全部操作请参阅“<a href="#control-keys">Control Keys</a>”。</p>
 
                         <h3 id="main-screen-navball">NavBall 的看法</h3>
-                        <p>NavBall 在球面上显示航天器的姿态和各个基准方向。Prograde 是前进方向，Retrograde 是其反方向；Normal / Antinormal 垂直于轨道面；Radial-Out / Radial-In 表示从母天体看去的正上方与正下方（Zenith / Nadir）。Target / Antitarget 是追踪目标的方向及其反方向，Maneuver 则是所设定的点火方向。</p>
+                        <p>NavBall 在球面上显示航天器的姿态和各个基准方向。Prograde 是前进方向，Retrograde 是其反方向；Normal / Antinormal 垂直于轨道面；Radial-Out / Radial-In 表示从母天体看去的正上方与正下方（Zenith / Nadir）。Target / Antitarget 是目标的方向及其反方向，Maneuver 则是所设定的点火方向。</p>
                         <p>Prograde / Retrograde 等以速度为基准的标记，<b>入轨前以空速为基准，入轨后以惯性速度为基准</b>。入轨的判定条件是近拱点高度超过母天体的大气层界面（卡门线）。该切换与 SAS 的姿态目标以及轨道线的显示基准保持一致。</p>
                         <p>各个方向的用途请参阅“<a href="#launch-sas">SAS（姿态自动保持）</a>”。</p>
 
@@ -189,7 +189,7 @@
                         </table>
                         <p>切换的时机是“近拱点高度超过大气层界面（卡门线）时”，这与入轨的判定相同。与此同时，<a href="#main-screen-navball">NavBall</a> 上 Prograde 等标记的基准也会从对空基准切换为惯性基准。</p>
                         <p>当多个对象的轨道线重叠时，可以通过颜色来区分对象。</p>
-                        <img src="./img/orbit-line-colors-en.jpg" alt="用颜色区分选中中、追踪中、悬停中以及其他对象轨道线的 Map View">
+                        <img src="./img/orbit-line-colors-en.jpg" alt="用颜色区分选中中、目标、悬停中以及其他对象轨道线的 Map View">
                         <table class="desc">
                             <thead>
                                 <tr>
@@ -204,7 +204,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-tracking"></span>黄色</td>
-                                    <td>追踪对象</td>
+                                    <td>目标</td>
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-hover"></span>红色</td>
@@ -212,7 +212,7 @@
                                 </tr>
                                 <tr>
                                     <td><span class="orbit-color orbit-color-other"></span>其他</td>
-                                    <td>既未被选中、也未被追踪、也未被悬停的对象</td>
+                                    <td>既未被选中、也不是目标、也未被悬停的对象</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -404,14 +404,14 @@
 
                         <h3 id="launch-preparation">发射准备</h3>
                         <p>选择发射场并打开“发射准备”，即可选择要使用的运载火箭和有效载荷，并设定自动发射的目标轨道与飞行路径。</p>
-                        <img src="./img/launch-preparation-en.jpg" alt="选择运载火箭与有效载荷，并设定启动序列参数的发射准备画面">
+                        <img src="./img/launch-preparation-en.jpg" alt="选择运载火箭与有效载荷，并设定发射序列参数的发射准备画面">
 
                         <p>从左侧列表中选择运载火箭和有效载荷。运载火箭一栏会显示发射费用、发射次数和最后一次飞行日期。画面上方可以修改运载火箭名称和有效载荷名称，并确认发射费用、当前资金以及发射后的资金。在当前版本中，即使发射后资金变为负数也可以发射。</p>
 
-                        <h4>启动序列参数</h4>
+                        <h4>发射序列参数</h4>
                         <p>设定自动发射所使用的目标值。设定值按运载火箭分别保存，下次选择同一运载火箭时会继续沿用。</p>
 
-                        <svg class="figure" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="表示转弯起始高度、转弯结束高度、Pitchover Angle 与远点高度关系的发射路径示意图">
+                        <svg class="figure" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="表示转弯起始高度、转弯结束高度、初始俯仰角与远点高度关系的发射路径示意图">
                             <defs>
                                 <marker id="launch-arrow-green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
                                     <path d="M 0 0 L 8 4 L 0 8 z" fill="#00d060" />
@@ -441,7 +441,7 @@
 
                             <line x1="120" y1="250" x2="120" y2="205" stroke="#888" stroke-dasharray="4,3" />
                             <path d="M 120 222 A 28 28 0 0 1 135 228" fill="none" stroke="#5bc0eb" stroke-width="2" />
-                            <text x="142" y="218" fill="#5bc0eb" font-size="14">Pitchover Angle</text>
+                            <text x="142" y="218" fill="#5bc0eb" font-size="14">初始俯仰角</text>
 
                             <circle cx="628" cy="50" r="6" fill="#f06" />
                             <line x1="628" y1="50" x2="628" y2="25" stroke="#f06" />
@@ -495,7 +495,7 @@
                                     <td>结束重力转弯的高度。箭体会朝着这一高度逐渐接近水平。若在到达之前预定轨道的远拱点已达到目标高度，则会在该时刻转入远拱点调整。</td>
                                 </tr>
                                 <tr>
-                                    <td>Pitchover Angle</td>
+                                    <td>初始俯仰角</td>
                                     <td>开始重力转弯时，箭体从垂直姿态开始倾倒的角度。越接近 0°，越会从接近垂直的姿态平缓地开始转弯；数值越大，则会在更早的阶段更大幅度地倾倒箭体。</td>
                                 </tr>
                                 <tr>
@@ -583,17 +583,17 @@
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td>风门增减</td>
+                                    <td>油门增减</td>
                                     <td>Left Shift / Left Ctrl</td>
                                     <td>一点一点地提高或降低推力。</td>
                                 </tr>
                                 <tr>
-                                    <td>风门最大</td>
+                                    <td>油门最大</td>
                                     <td>Z</td>
                                     <td>把推力一口气提到 100%。</td>
                                 </tr>
                                 <tr>
-                                    <td>风门切断</td>
+                                    <td>油门切断</td>
                                     <td>X</td>
                                     <td>把推力设为 0（发动机关机）。</td>
                                 </tr>
@@ -915,7 +915,7 @@
                                 <tr>
                                     <td>平移摄像机</td>
                                     <td>-</td>
-                                    <td>鼠标中键 + 拖动</td>
+                                    <td>鼠标中键 + 拖动<br />鼠标左键 + Alt + 拖动</td>
                                     <td>-</td>
                                 </tr>
                                 <tr>
@@ -991,7 +991,7 @@
                                     <td>-</td>
                                 </tr>
                                 <tr>
-                                    <td>开始追踪</td>
+                                    <td>设为目标</td>
                                     <td>O</td>
                                     <td>在列表上单击鼠标右键</td>
                                     <td>Y 键</td>
@@ -1009,25 +1009,25 @@
                                     <td>X 键</td>
                                 </tr>
                                 <tr>
-                                    <td>风门最大 *3</td>
+                                    <td>油门最大 *3</td>
                                     <td>Z</td>
                                     <td>-</td>
                                     <td>-</td>
                                 </tr>
                                 <tr>
-                                    <td>风门切断 *3</td>
+                                    <td>油门切断 *3</td>
                                     <td>X</td>
                                     <td>-</td>
                                     <td>-</td>
                                 </tr>
                                 <tr>
-                                    <td>增加风门 *3</td>
+                                    <td>增加油门 *3</td>
                                     <td>Left Shift</td>
                                     <td>-</td>
                                     <td>-</td>
                                 </tr>
                                 <tr>
-                                    <td>减少风门 *3</td>
+                                    <td>减少油门 *3</td>
                                     <td>Left Ctrl</td>
                                     <td>-</td>
                                     <td>-</td>
@@ -1438,7 +1438,7 @@
                                 </tr>
                                 <tr>
                                     <td>Target / Antitarget</td>
-                                    <td>朝向追踪目标的方向及其反方向。</td>
+                                    <td>朝向目标的方向及其反方向。</td>
                                 </tr>
                                 <tr>
                                     <td>Maneuver</td>
